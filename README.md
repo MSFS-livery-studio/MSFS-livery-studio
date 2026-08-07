@@ -4,7 +4,7 @@ MSFS Livery Studio is an experimental Windows desktop editor for creating Micros
 
 ## Current status
 
-**v0.4.4 Alpha**
+**v0.5.0 Alpha**
 
 The current aircraft profile is the FlyByWire A380X. This alpha build uses UV-island guides derived from user-supplied A380X paintkit model data and is still under active development.
 
