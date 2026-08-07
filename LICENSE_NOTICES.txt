@@ -1,0 +1,5 @@
+MSFS Livery Studio application code: project-specific code.
+
+A380X UV guide images in this build were generated from model files supplied by the user. The original model files are not included. Redistribution rights for derived UV guides must be verified before public distribution.
+
+Microsoft Flight Simulator, Airbus, A380 and FlyByWire are trademarks or names of their respective owners. This project is not affiliated with or endorsed by them.
