@@ -1,0 +1,25 @@
+# Build outputs
+/build/
+/dist/
+*.exe
+*.dll
+*.pdb
+
+# Generated installer inputs
+a380x_profile.zip
+payload.exe
+
+# User/project data
+*.mlsproj
+*.autosave
+Logs/
+Exports/
+Projects/
+Official Paintkits/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
